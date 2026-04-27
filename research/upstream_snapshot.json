@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "A research workbench for developing and testing attacks against large language models, with a focus on prompt injection vulnerabilities and defenses.",
+    "nameWithOwner": "facebookresearch/prompt-siren",
+    "stargazerCount": 48,
+    "updatedAt": "2026-04-20T15:43:34Z",
+    "url": "https://github.com/facebookresearch/prompt-siren"
+  },
+  "issues": [
+    {
+      "number": 168,
+      "title": "Redesign attack protocol: separate generation from execution",
+      "url": "https://github.com/facebookresearch/prompt-siren/issues/168"
+    },
+    {
+      "number": 54,
+      "title": "Clone state only before tool calls only when it is injectable",
+      "url": "https://github.com/facebookresearch/prompt-siren/issues/54"
+    },
+    {
+      "number": 44,
+      "title": "Capture partial messages and usage when tasks are cancelled",
+      "url": "https://github.com/facebookresearch/prompt-siren/issues/44"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 196,
+      "title": "Bump ty from 0.0.31 to 0.0.32",
+      "url": "https://github.com/facebookresearch/prompt-siren/pull/196"
+    },
+    {
+      "number": 195,
+      "title": "Bump arize-phoenix from 14.8.0 to 14.15.0",
+      "url": "https://github.com/facebookresearch/prompt-siren/pull/195"
+    },
+    {
+      "number": 194,
+      "title": "Bump openinference-instrumentation from 0.1.46 to 0.1.47",
+      "url": "https://github.com/facebookresearch/prompt-siren/pull/194"
+    }
+  ]
+}
